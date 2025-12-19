@@ -1,0 +1,28 @@
+# .NET
+bin/
+obj/
+
+# Playwright
+.playwright/
+**/.playwright/
+
+# Node
+node_modules/
+
+# Test outputs
+# .NET build outputs
+bin/
+obj/
+
+# Playwright
+.playwright/
+**/.playwright/
+
+# Test results
+TestResults/
+
+# Node
+node_modules/
+
+
+
