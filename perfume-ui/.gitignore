@@ -1,0 +1,10 @@
+# .gitignore
+**/bin/
+**/obj/
+.perfume-automation.suo
+*.user
+*.rsuser
+*.sln.docstates
+
+# Playwright folders
+**/.playwright/
